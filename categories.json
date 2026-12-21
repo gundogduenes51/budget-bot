@@ -1,0 +1,101 @@
+{
+  "ask_above": 100,
+  "never_remember": [
+    "PayPal",
+    "Uber Payments"
+  ],
+  "fixed_rules": [
+    {
+      "pattern": "Lohn|Gehalt",
+      "sign": "+",
+      "group": "income",
+      "label": "Salary",
+      "trusted_any_amount": true
+    },
+    {
+      "pattern": "Telefonica|Vodafone|Telekom|congstar",
+      "sign": "-",
+      "group": "needs",
+      "label": "Phone Bill"
+    },
+    {
+      "pattern": "Lieferando|Wolt|Uber ?Eats",
+      "sign": "-",
+      "group": "needs",
+      "label": "Food orders"
+    },
+    {
+      "pattern": "\\bSpace\\b",
+      "sign": "-",
+      "group": "savings",
+      "label": "N26 Spaces",
+      "trusted_any_amount": true,
+      "not_card": true
+    },
+    {
+      "pattern": "\\bSpace\\b",
+      "sign": "+",
+      "group": "savings",
+      "label": "N26 Spaces",
+      "trusted_any_amount": true,
+      "not_card": true
+    }
+  ],
+  "card_categories": {
+    "Lebensmittel": [
+      "needs",
+      "Groceries"
+    ],
+    "Gesundheit & Drogerien": [
+      "needs",
+      "Health"
+    ],
+    "Transport": [
+      "needs",
+      "Transport"
+    ],
+    "Bars & Restaurants": [
+      "wants",
+      "Restaurants & Cafés"
+    ],
+    "Freizeit": [
+      "wants",
+      "Freizeit"
+    ],
+    "Medien & Telekom": "ask",
+    "Shopping": "ask",
+    "Sonstiges": "ask"
+  },
+  "default_labels": {
+    "needs": [
+      "Rent",
+      "Groceries",
+      "Food orders",
+      "Food at work",
+      "Phone Bill",
+      "Transport",
+      "Health"
+    ],
+    "wants": [
+      "Restaurants & Cafés",
+      "Freizeit",
+      "Amazon",
+      "Travel",
+      "Shopping"
+    ],
+    "debts": [],
+    "savings": [
+      "Emergency Fund",
+      "Vacation Savings",
+      "Retirement Savings"
+    ]
+  },
+  "month_from_reference": [
+    "Rent"
+  ],
+  "_notlar": {
+    "Miete": "Eski 'açıklamada Miete geçen her şey Rent' kuralı kaldırıldı (2026-12-19). Kira bir kez sorulur, 'hatırla' ile kiraya verenin adı ve tutarı (±%5) öğrenilir.",
+    "Spaces": "N26 Space aktarımlarının ekstrede nasıl göründüğü doğrulanmadı; açıklamada 'Space' kelimesi geçen kart dışı transferler Birikim sayılır.",
+    "month_from_reference": "Bu satırlarda açıklamadaki ay adı ('Dezember Miete') bütçe ayı olur."
+  }
+}

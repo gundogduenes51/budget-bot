@@ -1,0 +1,10 @@
+.env
+data/
+out/
+__pycache__/
+*.csv
+*.xlsx
+*.pdf
+*.db
+*.log
+rules.json
